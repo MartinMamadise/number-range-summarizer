@@ -1,0 +1,31 @@
+# Maven build output
+target/
+ 
+# Compiled class files
+*.class
+ 
+# Packaged archives 
+*.jar
+*.war
+*.ear
+ 
+#  IntelliJ IDEA 
+.idea/
+*.iml
+*.iws
+*.ipr
+ 
+# Eclipse 
+.classpath
+.project
+.settings/
+ 
+# VS Code 
+.vscode/
+ 
+# macOS 
+.DS_Store
+ 
+# Windows 
+Thumbs.db
+ 
